@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+header {
+    background: #222;
+    color: #fff;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: red;
+}
+
+/* Hero Section */
+#hero {
+    text-align: center;
+    padding: 20rem 2rem;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #fff;
+}
+
+#hero h1 span {
+    color: white;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.7rem 1.5rem;
+    background: black;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: red;
+}
+
+/* Sections */
+section {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #222;
+}
+
+/* Projects */
+.project-container {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 300px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Contact Form */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input, textarea {
+    padding: 0.8rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+button {
+    padding: 0.8rem;
+    border: none;
+    background: #2575fc;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1a5bd8;
+}
+
+
+  </style>
+</head>
+<body>
+      <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="logo"></div>
+            <ul class="nav-links">
+                <li><a href="#about">Haqqimda</a></li>
+                <li><a href="#projects">Sabab</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <h1>Salom, men <span>Dilnura</span>!</h1>
+        <p>Men veb dasturchiman va zamonaviy interaktiv loyihalar yarataman.</p>
+        <a href="#projects" class="btn">Nega aynan men?</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>Haqqimda</h2>
+        <p>Men zamonaviy, toza va interaktiv veb sahifalar yaratishga ixtisoslashgan dasturchiman. HTML, CSS, va JavaScript bilan ishlayman.</p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Nega aynan men?</h2>
+        <div class="project-container">
+            <div class="project-card">
+                <h3></h3>
+                <p>Oddiy va zamonaviy dizayn bilan yarata olaman.</p>
+            </div>
+            <div class="project-card">
+                <h3></h3>
+                <p>JavaScript animatsiyalari bilan ishlay olaman.</p>
+            </div>
+            <div class="project-card">
+                <h3></h3>
+                <p>Responsive dizayn va mobil uchun optimizatsiya qila olaman.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Kontakt</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Ismingiz" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Xabaringiz" required></textarea>
+            <button type="submit">Yuborish</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Dilnura. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script src="script.js">
+      const form = document.getElementById('contact-form');
+
+form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Xabaringiz muvaffaqiyatli yuborildi!');
+    form.reset();
+});
+    </script>
+</body>
+</html>
